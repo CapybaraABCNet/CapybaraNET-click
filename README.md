@@ -1,0 +1,2 @@
+# CapybaraNET-click
+крутой кликер
